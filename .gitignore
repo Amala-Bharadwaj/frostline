@@ -1,0 +1,6 @@
+EXPLAIN.tmp.md
+QUESTIONS.md
+video/*.mp4
+video/.rec/
+node_modules/
+__pycache__/

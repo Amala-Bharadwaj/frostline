@@ -1,0 +1,103 @@
+{
+ "2025-26 season (thresholds from 2026-27)": {
+  "n": 1275,
+  "high_weeks": 195,
+  "calendar": {
+   "caught": 187,
+   "missed": 8,
+   "false_alarms": 476,
+   "quiet_ok": 604,
+   "recall": 0.959,
+   "precision": 0.282,
+   "accuracy": 0.62
+  },
+  "persistence": {
+   "caught": 52,
+   "missed": 143,
+   "false_alarms": 142,
+   "quiet_ok": 938,
+   "recall": 0.267,
+   "precision": 0.268,
+   "accuracy": 0.776
+  },
+  "frostline": {
+   "caught": 89,
+   "missed": 106,
+   "false_alarms": 210,
+   "quiet_ok": 870,
+   "recall": 0.456,
+   "precision": 0.298,
+   "accuracy": 0.752
+  }
+ },
+ "2026-27 season so far (thresholds from 2025-26)": {
+  "n": 557,
+  "high_weeks": 24,
+  "calendar": {
+   "caught": 10,
+   "missed": 14,
+   "false_alarms": 88,
+   "quiet_ok": 445,
+   "recall": 0.417,
+   "precision": 0.102,
+   "accuracy": 0.817
+  },
+  "persistence": {
+   "caught": 2,
+   "missed": 22,
+   "false_alarms": 4,
+   "quiet_ok": 529,
+   "recall": 0.083,
+   "precision": 0.333,
+   "accuracy": 0.953
+  },
+  "frostline": {
+   "caught": 15,
+   "missed": 9,
+   "false_alarms": 36,
+   "quiet_ok": 497,
+   "recall": 0.625,
+   "precision": 0.294,
+   "accuracy": 0.919
+  }
+ },
+ "both": {
+  "n": 1832,
+  "high_weeks": 219,
+  "calendar": {
+   "caught": 197,
+   "missed": 22,
+   "false_alarms": 564,
+   "quiet_ok": 1049,
+   "recall": 0.9,
+   "precision": 0.259,
+   "accuracy": 0.68
+  },
+  "persistence": {
+   "caught": 54,
+   "missed": 165,
+   "false_alarms": 146,
+   "quiet_ok": 1467,
+   "recall": 0.247,
+   "precision": 0.27,
+   "accuracy": 0.83
+  },
+  "frostline": {
+   "caught": 104,
+   "missed": 115,
+   "false_alarms": 246,
+   "quiet_ok": 1367,
+   "recall": 0.475,
+   "precision": 0.297,
+   "accuracy": 0.803
+  }
+ },
+ "high_weeks_outside_dec_feb": 22,
+ "latest_week": "2026-12-12",
+ "states_high_latest": [
+  "Delaware",
+  "Ohio",
+  "Texas",
+  "Wyoming"
+ ]
+}

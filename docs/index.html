@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frostline: a winter calendar for people on chemotherapy</title>
+<meta name="description" content="See which winter days the cold will hurt and which days infections are most dangerous during chemotherapy, from FDA drug labels, the live forecast and live CDC data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Cpath d=%22M20 3v34M5.3 11.5l29.4 17M5.3 28.5l29.4-17%22 stroke=%22%232a6ea6%22 stroke-width=%223%22/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<header class="top">
+  <div class="brand">
+    <svg class="flake" viewBox="0 0 40 40" aria-hidden="true"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"><path d="M20 3v34M5.3 11.5l29.4 17M5.3 28.5l29.4-17"/><path d="M15 6l5 4 5-4M15 34l5-4 5 4M6 17l6-1 -2-6M34 23l-6 1 2 6M6 23l6 1-2 6M34 17l-6-1 2-6"/></g></svg>
+    <div>
+      <h1>Frostline</h1>
+      <p class="sub">Which winter days will the cold hurt, and which days are infections most dangerous, on your chemotherapy schedule.</p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="plan">My two weeks</button>
+    <button role="tab" aria-selected="false" data-tab="accuracy">How good is the outlook</button>
+    <button role="tab" aria-selected="false" data-tab="sources">Sources</button>
+  </nav>
+</header>
+
+<main>
+<section id="plan" class="panel active">
+  <form id="form" class="controls" autocomplete="off">
+    <label>Regimen
+      <select id="regimen"></select>
+    </label>
+    <label>Most recent infusion
+      <input type="date" id="infusion" required>
+    </label>
+    <label>Days between infusions
+      <input type="number" id="cycle" min="7" max="42" step="1">
+    </label>
+    <label class="town">Town
+      <input type="text" id="town" placeholder="Columbus, Ohio" required>
+    </label>
+    <label class="comfort"><span>Cold bothers me below <output id="comfortOut">32</output> F</span>
+      <input type="range" id="comfort" min="10" max="60" step="1" value="32">
+    </label>
+    <div class="actions">
+      <button type="submit" class="go">Build my calendar</button>
+      <button type="button" id="example" class="ghost">Try an example</button>
+    </div>
+  </form>
+  <p id="status" class="status" role="status"></p>
+
+  <div id="result" hidden>
+    <div class="headline" id="headline"></div>
+    <div class="ribbon-wrap">
+      <svg id="ribbon" viewBox="0 0 1000 300" role="img" aria-label="Two-week ribbon of forecast lows, cold-sensitive days and low white-cell days"></svg>
+      <div class="legend">
+        <span><i class="sw frost"></i>Frost day: 0 to 2 days after oxaliplatin and the forecast is below your line</span>
+        <span><i class="sw chill"></i>Symptoms can linger up to 14 days: keep cold drinks and metal away</span>
+        <span><i class="sw shield"></i>Low white-cell window, CDC outlook High</span>
+        <span><i class="sw guard"></i>Low white-cell window, outlook below High</span>
+      </div>
+    </div>
+    <div class="cal-and-detail">
+      <div class="cal" id="cal"></div>
+      <aside class="detail" id="detail" aria-live="polite"></aside>
+    </div>
+    <div class="resp">
+      <div class="resp-head">
+        <h2 id="respTitle">Respiratory illness in your state</h2>
+        <p id="respNote"></p>
+      </div>
+      <svg id="respChart" viewBox="0 0 1000 260" role="img" aria-label="Weekly share of emergency visits for respiratory illness in your state"></svg>
+    </div>
+    <div class="print-row"><button type="button" id="print" class="ghost">Print a fridge sheet</button></div>
+  </div>
+</section>
+
+<section id="accuracy" class="panel">
+  <div class="acc-intro">
+    <h2>Would the outlook have warned you in time?</h2>
+    <p>A patient deciding how careful to be during next week's low white-cell days can only use CDC numbers that are already published, which run about two weeks behind. For every state and every fall-to-spring week since October 2025, I asked three rules whether the coming week would be rated High or Very High by the CDC, using only data that was public three weeks earlier, and then checked the CDC's actual rating.</p>
+  </div>
+  <div class="acc-grid" id="accGrid"></div>
+  <div class="acc-state">
+    <label>Look at one state <select id="accState"></select></label>
+    <svg id="accStrip" viewBox="0 0 1000 190" role="img" aria-label="Week by week warnings and real CDC ratings for one state"></svg>
+  </div>
+  <p class="fine" id="accNote"></p>
+</section>
+
+<section id="sources" class="panel">
+  <h2>Every step and number comes from somewhere you can check</h2>
+  <div id="srcList" class="src-list"></div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Frostline does not diagnose anything and does not replace your care team. Your oncology team knows your exact low-count days. Call your doctor right away if you have a temperature of 100.4 F (38 C) or higher. Nothing you type is stored or sent anywhere except the town name, which goes to the Open-Meteo forecast service.</p>
+</footer>
+<script src="app.js" type="module"></script>
+</body>
+</html>

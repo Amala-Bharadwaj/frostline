@@ -1,0 +1,82 @@
+{
+ "oxaliplatin": {
+  "set_id": "11377169-7986-45b1-8298-6f0533efa3c3",
+  "effective": "20241003",
+  "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11377169-7986-45b1-8298-6f0533efa3c3",
+  "window": [
+   7,
+   12
+  ],
+  "nadir_quote": null,
+  "cold": [
+   0,
+   14
+  ],
+  "cold_peak": [
+   0,
+   2
+  ],
+  "cold_quotes": [
+   "Acute Neuropathy Acute neuropathy typically presents as a reversible, primarily peripheral sensory neuropathy that occurs within hours or 2 days following a dose, resolves within 14 days, and frequently recurs with further dosing.",
+   "The symptoms can be precipitated or exacerbated by exposure to cold temperature or cold objects and they usually present as transient paresthesia, dysesthesia and hypoesthesia in the hands, feet, perioral area, or throat.",
+   "Do not drink cold drinks or use ice cubes in drinks."
+  ],
+  "cold_steps": [
+   "Cover your skin if you go outdoors in cold temperatures.",
+   "Do not breathe deeply when exposed to cold air.",
+   "Wear gloves to touch cold objects.",
+   "Be aware that most metals are cold to touch, especially in the winter.",
+   "If your hands get cold, wash them with warm water."
+  ]
+ },
+ "docetaxel": {
+  "set_id": "00c61d11-d6b7-4618-b6f6-2592dbcc8af7",
+  "effective": "20250120",
+  "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c61d11-d6b7-4618-b6f6-2592dbcc8af7",
+  "window": [
+   5,
+   9
+  ],
+  "nadir_quote": "The median time to nadir was 7 days, while the median duration of severe neutropenia (<500 cells/mm 3 ) was 7 days."
+ },
+ "paclitaxel": {
+  "set_id": "0c12c77c-5fd4-48dc-a318-e96892233992",
+  "effective": "20240624",
+  "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c12c77c-5fd4-48dc-a318-e96892233992",
+  "window": [
+   9,
+   13
+  ],
+  "nadir_quote": "Neutrophil nadirs occurred at a median of 11 days."
+ },
+ "doxorubicin": {
+  "set_id": "00634b2b-4e48-4178-8877-28582af894ad",
+  "effective": "20261120",
+  "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00634b2b-4e48-4178-8877-28582af894ad",
+  "window": [
+   10,
+   14
+  ],
+  "nadir_quote": "When doxorubicin hydrochloride is administered every 21 days, the neutrophil count reaches its nadir 10 to 14 days after administration with recovery usually occurring by day 21."
+ },
+ "cyclophosphamide": {
+  "set_id": "02e64046-687d-449e-e063-6294a90a6c32",
+  "effective": "20241220",
+  "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02e64046-687d-449e-e063-6294a90a6c32",
+  "window": [
+   7,
+   14
+  ],
+  "nadir_quote": "The nadirs of the reduction in leukocyte count and thrombocyte count are usually reached in weeks 1 and 2 of treatment."
+ },
+ "carboplatin": {
+  "set_id": "1c275825-0275-4c73-b650-e4c1519f13b8",
+  "effective": "20240107",
+  "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c275825-0275-4c73-b650-e4c1519f13b8",
+  "window": [
+   19,
+   23
+  ],
+  "nadir_quote": "Median nadir occurs at day 21 in patients receiving single agent carboplatin."
+ }
+}
