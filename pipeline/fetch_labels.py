@@ -31,7 +31,7 @@ def sentence(rec, pattern):
     text = " ".join(" ".join(v) for k, v in rec.items() if k != "openfda" and isinstance(v, list) and v and isinstance(v[0], str))
     text = re.sub(r"</?[a-zA-Z][^>]*>", " ", text)
     m = re.search(r"[^.]*" + pattern + r"[^.]*\.", text, re.I)
-    return re.sub(r"\s+", " ", m.group(0)).strip() if m else None
+    return re.sub(r"^Acute Neuropathy ", "", re.sub(r"\s+", " ", m.group(0)).strip()) if m else None
 
 
 def main():

@@ -22,6 +22,9 @@ await page.goto(base + (process.argv[3] || ""));
 for (const s of steps) {
   if (s.wait) await page.waitForTimeout(s.wait);
   if (s.click) await page.click(s.click);
+  if (s.fill) await page.fill(s.fill[0], s.fill[1]);
+  if (s.select) await page.selectOption(s.select[0], s.select[1]);
+  if (s.scroll) await page.locator(s.scroll).first().evaluate(e => window.scrollTo(0, e.getBoundingClientRect().top + window.scrollY - 20));
   if (s.eval) await page.evaluate(s.eval);
   if (s.shot) await page.screenshot({ path: s.shot });
 }
